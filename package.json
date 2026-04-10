@@ -79,7 +79,7 @@
     "delay": "^4.3.0",
     "eslint-plugin-import": "^2.15.0",
     "katex": "^0.10.0",
-    "mathjs": "^5.4.1",
+    "mathjs": "^15.2.0",
     "mf-parser": "^1.1.6",
     "mime-types": "^2.1.21",
     "node-jsgraph": "2.1.12",
